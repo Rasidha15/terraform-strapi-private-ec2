@@ -19,3 +19,6 @@ All infrastructure is managed using **Infrastructure as Code (IaC)** and environ
 - Security Groups for controlled access
 - Dockerized Strapi application via user_data
 
+---
+Documentation reviewed and updated via feature branch.
+
